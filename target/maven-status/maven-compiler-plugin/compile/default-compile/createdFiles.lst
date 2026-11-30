@@ -1,0 +1,10 @@
+cl\duoc\viviendas\dao\PersistenciaException.class
+cl\duoc\viviendas\conexion\ConexionBD.class
+cl\duoc\viviendas\App.class
+cl\duoc\viviendas\model\Departamento.class
+cl\duoc\viviendas\model\ConEstacionamiento.class
+cl\duoc\viviendas\dao\ViviendaDAO.class
+cl\duoc\viviendas\Launcher.class
+cl\duoc\viviendas\model\Casa.class
+cl\duoc\viviendas\controller\MainController.class
+cl\duoc\viviendas\model\Vivienda.class
